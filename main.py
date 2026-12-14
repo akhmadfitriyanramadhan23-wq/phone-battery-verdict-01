@@ -1,8 +1,9 @@
 import os
 
-# Revision note: "Three percent" opens in the battery's own weary voice;
-# the lie, the waiting people, the couch, then "in pajamas" escalate in
-# three beats and end on the visual evidence instead of an explanation.
+# Revision note: "Three percent" opens in the battery's own weary voice,
+# then the verdict escalates lie -> sofa -> pajamas: the 'on my way' text,
+# the people already waiting there, the couch it was sent from, and finally
+# the pajamas as visual proof nobody was leaving. Evidence, not explanation.
 LINE = "Three percent left, and I watched you text 'on my way' to people already there, from the couch, in pajamas."
 
 
